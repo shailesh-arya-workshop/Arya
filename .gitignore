@@ -1,0 +1,18 @@
+# Gradle / Android build output
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing secrets — kabhi commit mat karna
+*.jks
+*.keystore
+keystore.properties
+.env
+
+# OS / editor
+.DS_Store
